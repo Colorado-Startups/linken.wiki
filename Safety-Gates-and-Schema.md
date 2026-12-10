@@ -23,3 +23,13 @@ sequenceDiagram
 | `game_beacons` | URN-deduplicated published beacons & ISO week cadence | Indexed by `iso_week` |
 | `game_quests` | 3 UTC daily quests (`daily_beacon`, `daily_engage`, `daily_ally`) | Keyed `(day, quest_id)` |
 | `game_events` | Audited XP history (`post_publish`, `spar_win`, `outcome_logged`) | `< 1.5 ms` SQL transaction |
+
+## LinkedIn ToS & Compliant API Boundaries
+
+| Lane | Capability & Eligibility | Policy Verdict |
+|---|---|---|
+| **Self-Serve API (Live)** | `GET /v2/userinfo`, `POST /rest/posts`, image/PDF uploads via Human Publish Gate | **Allowed** (`openid`, `profile`, `w_member_social`) |
+| **Community Management API** | Org-vetted live `memberCreatorPostAnalytics` (`IMPRESSIONS`, `POST_SAVE`, clicks) & `memberFollowersCount` ([linken-pro#198](https://github.com/Colorado-Startups/linken-pro/issues/198)) | **Allowed** (registered org vetting + demo video) |
+| **Local Export Ingestion** | User-downloaded `.zip` (`archive_load`) + Creator Analytics `.xlsx` ([linken-pro#197](https://github.com/Colorado-Startups/linken-pro/issues/197)) | **Allowed** (zero scraping; local files only) |
+| **EEA/CH Portability API** | Optional `r_dma_portability_member` snapshot sync ([linken#248](https://github.com/Colorado-Startups/linken/issues/248)) | **Allowed in EEA/CH only** (US excluded) |
+| **Chrome DOM Driving / Scraping** | Browser extensions reading, modifying, or auto-clicking `linkedin.com` | **PROHIBITED** (UA Section 8.2 & Prohibited Extensions) |
