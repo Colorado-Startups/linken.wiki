@@ -17,7 +17,7 @@ flowchart TB
 
 | Layer | Constraint | Implementation |
 |---|---|---|
-| Canvas Overworld | `0` `<svg>` tags | `ui/map.js` (`hitTargets` pill boxes + pointer drag tilt) |
+| Canvas Overworld | `0` `innerHTML`, real PNG art + optional small UI icons | `ui/map.js` (`hitTargets` pill boxes + pointer drag tilt) |
 | DOM Rendering | `0` `innerHTML` | `ui/dom.js` (`createElement` + `textContent` only) |
 | Tactile 3D Art | Diorama miniatures | `docs/linken.jpg` + `ui/assets/{art,meshy}/*.png` |
 | Audio Synth | `0` external files | `ui/audio.js` muteable Web Audio synth FX |
