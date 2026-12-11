@@ -30,3 +30,10 @@ flowchart LR
 | `v1.4.2` | `2047e1c` | `Config.mediaStat` Worker seam (`#255`) |
 | `v1.4.3` | `434b1e3` | Universal `.mcpb` / Agent Plugins 1.0.0 packager (`#256`), `/rest/me` `403` fallback + `analytics_sync` 30th tool (`#257`) |
 | `v1.4.4` | `2bf1f49` | Complete lifetime `IMPRESSION` + `COMMENT` + `REACTION` dedup guard & URN validation (`#259`) |
+
+## Next Session Pickup (`main` `3f72429`)
+
+| Priority | Item | State |
+| --- | --- | --- |
+| `1` | Open PR [`#268`](https://github.com/Colorado-Startups/linken/pull/268) (Dependabot Actions bump) | All checks green; ready for head-SHA review & squash-merge |
+| `2` | Issue [`#248`](https://github.com/Colorado-Startups/linken/issues/248) (`r_dma_portability_member`) | Sole remaining open feature (EEA & Switzerland members only) |
