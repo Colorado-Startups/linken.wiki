@@ -1,29 +1,32 @@
-# Linken Wiki (`v1.4.1`)
+# Linken Wiki (`v1.4.4`)
 
-Local-first LinkedIn companion framed as **The Lightbringer's Realm** (Switch 2 sunlit 3D diorama HUD + MCP server).
+Local-first LinkedIn companion framed as **The Lightbringer's Realm** (`30` MCP tools, `7` skills, sunlit Canvas 3D HUD + universal `.mcpb` / Agent Plugins 1.0.0 bundle).
 
 ```mermaid
 flowchart LR
-  Host["8 AI Hosts (MCP)"] -->|stdio or /mcp| Server["Linken Server (src/server.ts)"]
+  Host["8 AI Hosts (MCP / .mcpb)"] -->|stdio or /mcp| Server["Linken Server (src/server.ts)"]
   Server -->|SQLite WAL| DB["Schema v3 (src/game.ts)"]
   Server -->|Static Local UI| HUD["Sunlit Canvas 3D HUD"]
   Server -->|ApproveGate| Gate["Human Publish Gate"]
-  Gate -->|explicit Publish| LI["LinkedIn API"]
+  Gate -->|explicit Publish| LI["LinkedIn API (/v2/userinfo or /rest/me)"]
 ```
 
 ## Navigation
 
 | Page | Covers |
-|---|---|
-| [[Realm Regions and HUD]] | 7 islands, 6 mini-games, 3D diorama art (`docs/linken.jpg`, `ui/assets/art`) |
-| [[Top Voice and Outcome Radar]] | 6 editorial pillars, Dwell/Save scorer, Outcome Ledger |
-| [[8 Host MCP Pairing]] | Verified configs for 8 hosts (`OpenCode`, `Goose`, `Zed`, `Devin`, `Claude`, `Antigravity`, `Ollama`, `M365`) |
+| --- | --- |
+| [[Realm Regions and HUD]] | 7 islands, 6 mini-games, 3D diorama art (`hero-linken.png`, `ui/assets/{art,meshy}`) |
+| [[Top Voice and Outcome Radar]] | 6 editorial pillars, Dwell/Save scorer, `analytics_sync` Outcome Ledger |
+| [[8 Host MCP Pairing]] | Verified configs + universal `.mcpb` / Agent Plugins 1.0.0 across 8 hosts |
 | [[Lightbringer Codex and Arena]] | 6 60-second guides and 5-boss Troll Combat matrix |
-| [[Safety Gates and Schema]] | Human Publish Gate, Keychain secret isolation, Schema v3 tables |
+| [[Safety Gates and Schema]] | Human Publish Gate, Keychain isolation, Schema v3 tables, LinkedIn ToS boundaries |
 
 ## Release Scoreboard
 
 | Version | Commit | Focus |
-|---|---|---|
+| --- | --- | --- |
 | `v1.4.0` | `f81f534` | Schema v3 RPG engine, Top Voice Radar, Codex, 5 game MCP tools, L6 HUD |
 | `v1.4.1` | `d97ffeb` | Restored Linken hero, tactile 3D diorama bosses/islands, minimal-text HUD |
+| `v1.4.2` | `2047e1c` | `Config.mediaStat` Worker seam (`#255`) |
+| `v1.4.3` | `434b1e3` | Universal `.mcpb` / Agent Plugins 1.0.0 packager (`#256`), `/rest/me` `403` fallback + `analytics_sync` 30th tool (`#257`) |
+| `v1.4.4` | `2bf1f49` | Complete lifetime `IMPRESSION` + `COMMENT` + `REACTION` dedup guard & URN validation (`#259`) |
