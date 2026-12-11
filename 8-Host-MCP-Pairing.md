@@ -27,4 +27,4 @@ flowchart LR
 | Output | Contents | Rule Guard |
 | --- | --- | --- |
 | `dist/linken-v<ver>.mcpb` | `manifest.json`, `icon.png`, `plugin/run.sh`, `src/`, `skills/` | Standalone 1-click Claude Desktop extension |
-| `dist/linken-plugin/` | `plugin.json`, `mcp.json`, `.claude-plugin/`, `.cursor-plugin/`, 7 `skills/` | Strips repo-root contributor `AGENTS.md` / `CLAUDE.md` |
+| `dist/linken-plugin/` | `plugin.json`, `mcp.json`, `.claude-plugin/`, `.cursor-plugin/`, 7 `skills/` | Repo root omits `AGENTS.md` (`#224`); packager also strips any `AGENTS.md` / `CLAUDE.md` |
