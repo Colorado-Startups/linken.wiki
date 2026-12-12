@@ -1,46 +1,38 @@
 # Linken Ecosystem Alignment
 
-> Visual alignment blueprint for [`Colorado-Startups/linken`](https://github.com/Colorado-Startups/linken) ([Issue #269](https://github.com/Colorado-Startups/linken/issues/269) | [Project Board #9](https://github.com/orgs/Colorado-Startups/projects/9)).
+> Alignment blueprint and `v1.5.0` execution ledger for [`Colorado-Startups/linken`](https://github.com/Colorado-Startups/linken) ([Issue #269](https://github.com/Colorado-Startups/linken/issues/269) closed via `#277` | [Project Board #9](https://github.com/orgs/Colorado-Startups/projects/9)).
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  AI["AI Desktop 13-Surface MCP<br/>1 SKILL.md + org.coloradostartups/linken"] <--> GH["Repo Template + Workers Builds<br/>product.lock + bump.yml"]
-  GH <--> CF["Cloudflare Room & /mcp<br/>$0 Free Workers · Linux Apache-2.0 OSS"]
+  AI["13+ Verified AI Platforms<br/>SKILL.md + io.github.Colorado-Startups/linken"] <--> TS["Node 26 Native TypeScript + UI Build<br/>35 MCP Tools + 8 Skills + .mcpb"]
+  TS <--> OSS["$0 Free Linux & macOS OSS (Apache-2.0)<br/>install.sh + Secret Service + 3-Adventure HUD"]
 ```
 
-## Language Simplification
+## `v1.5.0` Alignment Delivery Scoreboard (`463b786`)
 
-| Metric | Value |
-|---|---|
-| Measured today | `TS 84.2%, JS 10.6%, Python 1.7%, HTML 1.6%, CSS 1.1%, Shell 0.9%` |
-| Target stack | `TypeScript 100% (Node 24 native .ts) + HTML/CSS` |
-| Action | Port remaining 10.6% JS, 1.7% Python, and 0.9% Shell utilities to strict Node 24 `.ts`. |
+| Milestone | PR | Status | Shipped Outcome |
+| --- | --- | --- | --- |
+| Free Linux OSS | `#271` | Shipped | `./install.sh` (`~/.local` + `--hardened` `/usr/local`), `linken-token` (`secret-tool` / `chmod 600`), `zenity` / `kdialog` / `/dev/tty` Publish gate |
+| 13+ MCP Hosts & Registry | `#272` | Shipped | `@colorado-startups/linken`, `server.json` (`io.github.Colorado-Startups/linken`), `src/hosts.ts`, `SKILL.md`, TS `build-plugin-bundle.ts` & `build-npm.ts` |
+| Adventure 2 Company Tools | `#273` | Shipped | `src/company.ts` (`5` tools -> `35` total) + `linken-company` skill (`8` total) in Terms-safe `Guided` or `API` mode |
+| UI TS & Gated Routes | `#274` | Shipped | `ui/src/*.ts` compiler (`tools/build-ui.ts`), loopback CSRF + Origin + `Sec-Fetch-Site` + helper-gated HUD routes |
+| Adventure 1 Personal HUD | `#275` | Shipped | Live virality meter, 90m Golden Hour timer, isolated `R/S/X/D` shortcuts, Halt Guard, Top Voice SVG gauge |
+| Adventure Hub + 2 & 3 HUD | `#276` | Shipped | Responsive 3-Adventure switcher, Company Page HUD, Group Citadel + Weekly Threads, `100/100/100/100` Lighthouse |
+| WebP Sprites & `v1.5.0` | `#277` | Shipped | `534 KB` (`546,980` B) across `12` `.webp` sprites (`2.26 MB` `ui/assets/` `< 3 MB` Worker cap), `tools/sample-export.ts`, closes `#269` |
 
-## Distribution & OSS Scope
+## Language Composition (`v1.5.0` at `463b786`)
+
+| Language | Share (`v1.5.0`) | Role in `Colorado-Startups/linken` |
+| --- | --- | --- |
+| **TypeScript** | `81.3%` (`963.6 KB`, `101` `.ts` files) | All MCP server code (`src/`), HUD source (`ui/src/`), build/bundle tools (`tools/*.ts`), and tests (`tests/`) on Node `>= 26` |
+| **JavaScript** | `13.1%` (`155.3 KB`) | Zero-import trusted helper (`trusted/linken-linkedin.mjs`), compiled browser HUD (`ui/*.js`), and `quality/collectors/` |
+| **HTML + CSS** | `3.3%` (`38.1 KB`) | Local 3-Adventure HUD shell (`ui/index.html`, `ui/game.css`) and quality reports |
+| **Python + Shell** | `2.3%` (`27.6 KB`) | Merge policy gate (`tools/merge_policy*.py`), POSIX `install.sh`, `trusted/linken-token`, `trusted/linken-linkedin`, `plugin/*.sh` |
+
+## Distribution, OSS & Sovereign AI Guardrails
 
 | Pillar | Standard |
-|---|---|
-| License & Distribution | Public `Apache-2.0`; free self-install for Linux and all community builders (`$0`) |
-| Public Repo Guardrail | Zero commercial store pricing or purchase flows in `Colorado-Startups/linken` |
-| All-AI Policy | Lifted ChatGPT/Codex & Grok Build exclusions; PRC-hosted model ban remains enforced |
-
-## 13-Surface Unified MCP Packager
-
-OpenAI (`ChatGPT`/`Codex`) and SpaceX/xAI (`Grok Build`, ex-Cursor) exclusions are lifted across the portfolio while keeping the China-hosted model ban. One canonical `SKILL.md` (`agentskills.io`) + `server.json` emits all 13 surfaces:
-
-| # | Tier | Surface | Packaging / Config |
-|---:|---|---|---|
-| `1` | Top 7 Code/Cowork | OpenAI ChatGPT / Codex | `.codex/config.toml` + `chatgpt-app.json` + `skills/` |
-| `2` | Top 7 Code/Cowork | Claude Desktop / Cowork | `.claude-plugin` + `skills/` + Custom Connector OAuth |
-| `3` | Top 7 Code/Cowork | Microsoft 365 Copilot | Copilot declarative agent ZIP + HTTP MCP |
-| `4` | Top 7 Code/Cowork | Antigravity Desktop | `plugin.json` + `mcp_config.json` + `rules/AGENTS.md` + `skills/` |
-| `5` | Top 7 Code/Cowork | Devin Desktop | `mcp_config.json` (`transport: "http"`) + `skills/` |
-| `6` | Top 7 Code/Cowork | OpenCode Desktop | `package.json` + `opencode.json` + `skills/` |
-| `7` | Top 7 Code/Cowork | Grok Build (ex-Cursor) | `mcp.json` + `skills/` |
-| `8` | Bonus Local | LM Studio | `lmstudio/mcp.json` |
-| `9` | Bonus Local | AnythingLLM | `anythingllm_mcp_servers.json` |
-| `10` | Bonus Local | Goose Desktop | `goose/config.yaml` (`streamable_http`) |
-| `11` | Bonus Local | Zed Desktop | `extension.toml` + flat `context_servers` |
-| `12` | Bonus Local | GitHub / VS Code Copilot CLI | `mcp-config.json` (`type: "http"`) |
-| `13` | Enterprise & Registry | Official MCP Registry + Enterprise OAuth | `server.json` + Gemini Enterprise & Harvey OAuth 2.1 |
+| --- | --- |
+| License & Distribution | Public `Apache-2.0`; `$0` free self-install for Linux and macOS community builders (`./install.sh` or `npx -y @colorado-startups/linken`) |
+| Public Repo Boundary | Zero commercial store pricing or purchase flows in `Colorado-Startups/linken`; downstream commercial packaging lives separately |
+| All-AI Policy & Ban | OpenAI (`ChatGPT`/`Codex`) and xAI (`Grok Build`) enabled (`13+` platforms); China-hosted model ban (`EXCLUDED_AI_PLATFORMS`) enforced |
