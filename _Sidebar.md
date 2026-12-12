@@ -6,3 +6,4 @@
 * [[Lightbringer Codex and Arena]]
 * [[8 Host MCP Pairing]]
 * [[Safety Gates and Schema]]
+* [[Ecosystem Alignment|Ecosystem-Alignment]]

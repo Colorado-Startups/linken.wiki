@@ -20,6 +20,7 @@ flowchart LR
 | [[8 Host MCP Pairing]] | Verified configs + universal `.mcpb` / Agent Plugins 1.0.0 across 8 hosts |
 | [[Lightbringer Codex and Arena]] | 6 60-second guides and 5-boss Troll Combat matrix |
 | [[Safety Gates and Schema]] | Human Publish Gate, Keychain isolation, Schema v3 tables, LinkedIn ToS boundaries |
+| [[Ecosystem Alignment|Ecosystem-Alignment]] | Free Linux OSS, 13-surface MCP (`server.json`), lifted AI rules, TS 100% ([`#269`](https://github.com/Colorado-Startups/linken/issues/269)) |
 
 ## Release Scoreboard
 
@@ -37,3 +38,4 @@ flowchart LR
 | --- | --- | --- |
 | `1` | Open PR [`#268`](https://github.com/Colorado-Startups/linken/pull/268) (Dependabot Actions bump) | All checks green; ready for head-SHA review & squash-merge |
 | `2` | Issue [`#248`](https://github.com/Colorado-Startups/linken/issues/248) (`r_dma_portability_member`) | Sole remaining open feature (EEA & Switzerland members only) |
+| `3` | Issue [`#269`](https://github.com/Colorado-Startups/linken/issues/269) ([Ecosystem Alignment](Ecosystem-Alignment)) | Unify 13-surface MCP + `server.json` + TS 100% (`Board #9`) |
