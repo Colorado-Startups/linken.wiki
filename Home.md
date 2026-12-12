@@ -59,8 +59,11 @@ flowchart LR
 | `v1.4.1` | `d97ffeb` | Restored Linken hero, tactile 3D diorama bosses/islands, minimal-text HUD |
 | `v1.4.0` | `f81f534` | Schema v3 RPG engine, Top Voice Radar, Codex, 5 game MCP tools, L6 HUD |
 
-## Open Backlog (`main` `463b786`)
+## Open Backlog & [Project Board #9](https://github.com/orgs/Colorado-Startups/projects/9) (`P0 -> P2`)
 
-| Priority | Item | State |
-| --- | --- | --- |
-| `1` | Issue [`#248`](https://github.com/Colorado-Startups/linken/issues/248) (`r_dma_portability_member`) | Sole open feature (optional EEA & Switzerland Member Data Portability API sync); `#268` and `#269` shipped in `v1.5.0` |
+| Priority | Item | Type | Next Step |
+| :---: | --- | :---: | --- |
+| `P0` | Publish `@colorado-startups/linken` `v1.5.1` (`npm` + Official MCP Registry) | Feature | Owner interactive `npm publish --access public` (`colorado-startups` org) + `mcp-publisher publish` |
+| `P1` | Issue [`#280`](https://github.com/Colorado-Startups/linken/issues/280) (Watch `commentUrn` + Pagination) | Bug | Include `kind + actor + text` for `commentUrn`/`replyUrn` keys and `offset` paging beyond `20` items |
+| `P1` | `v1.6`: Local Snapshot Diff & Unfollow Watcher | Feature | Compare `Connections.csv` / pasted follower snapshots locally with zero scraping |
+| `P2` | Issue [`#248`](https://github.com/Colorado-Startups/linken/issues/248) (`r_dma_portability_member`) | Enhancement | Optional EEA & Switzerland Member Data Portability API sync (`#268`, `#269` shipped in `v1.5.0`) |
