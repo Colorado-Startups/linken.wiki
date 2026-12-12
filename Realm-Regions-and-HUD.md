@@ -29,15 +29,15 @@ flowchart TB
 
 | Adventure | Sub-Views & Controls | Local API Routes (`127.0.0.1` Loopback) |
 | --- | --- | --- |
-| **Adventure 1: Personal Profile** | `8` sub-tabs (`All`, `Overworld`, `Forge`, `Arena`, `Allies`, `Dungeon`, `Codex`, `13 Hosts`), 7-island tilt canvas, virality fold meter, 90m Golden Hour bar, isolated `R/S/X/D` Inbox triage, Top Voice SVG gauge | `GET /api/state`, `/api/game/*`, `/api/replies`, `/api/inbox`, `/api/connections`; `POST /api/analyze-post`, `/api/hookshot`, `/api/publish`, `/api/analyze-comment`, `/api/replies/mark`, `/api/inbox/mark`, `/api/connections/rate`, `/api/game/act`, `/api/analytics/sync` |
+| **Adventure 1: Personal Profile** | `9` sub-tabs (`All`, `Overworld`, `Forge`, `Arena`, `Watch`, `Allies`, `Dungeon`, `Codex`, `13 Hosts`), 7-island tilt canvas, virality fold meter, 90m Golden Hour bar, Notifications Watch (`+10 XP` done), isolated `R/S/X/D` Inbox triage, Top Voice SVG gauge | `GET /api/state`, `/api/notifications`, `/api/game/*`, `/api/replies`, `/api/inbox`, `/api/connections`; `POST /api/analyze-post`, `/api/hookshot`, `/api/publish`, `/api/analyze-comment`, `/api/notifications/{add,mark}`, `/api/replies/mark`, `/api/inbox/mark`, `/api/connections/rate`, `/api/game/act`, `/api/analytics/sync` |
 | **Adventure 2: Company Page** | Page selector (`company.json`), `API-ready` vs `Guided` mode badge, 3,000-char / `15-140` hook / `0-1` link / `0-3` tag / zero-em-dash meter, Human Publish Gate checkbox (`202` / dry-run / Guided checklist / API publish), comments queue, KPI + SVG Engagement Ring | `GET /api/company`, `/api/analytics`; `POST /api/company/analyze`, `/api/company/publish`, `/api/company/comments`, `/api/analytics/sync` |
 | **Adventure 3: Group Citadel** | Group selector, `Join Requests` vs `Member Hygiene`, Halt Guard lock, `Today: 0/25` & `Sitting: 0/10` pace badges (`15-45s` gap, `>= 5` mutual trust), Elf/Troll card scorer, per-`(group, day)` Weekly Threads Builder (`Mon Welcome`, `Wed Asks & Offers`, `Fri Colorado Wins`) | `GET /api/groups`; `POST /api/groups/check`, `/api/groups/mark` |
 
 ## HUD Quality, WebP Assets & Security Contract
 
-| Layer | Verified Benchmark (`v1.5.0`) | Implementation |
+| Layer | Verified Benchmark (`v1.5.1`) | Implementation |
 | --- | --- | --- |
-| **Lighthouse Audit** | `100/100/100/100` (Perf, A11y, Best Practices, SEO) at `82ccb80` (`#276`) | `:focus-visible` outlines, ARIA `tablist` / `progressbar` (`aria-valuenow`), WCAG AA `#8c5604` contrast, `<= 900px` & `<= 480px` grids |
+| **Lighthouse Audit** | `100/100/100/100` (Perf, A11y, Best Practices, SEO) at `82ccb80` (`#276`) & `#278` | `:focus-visible` outlines, ARIA `tablist` / `progressbar` (`aria-valuenow`), WCAG AA `#8c5604` contrast, `<= 900px` & `<= 480px` grids |
 | **WebP Sprites & Asset Cap** | `534 KB` (`546,980` B) across `12` `.webp` sprites (`2.26 MB` total `ui/assets/` `< 3 MB` Worker cap) | `8` art sprites (`ui/assets/art/*.webp`) + `4` 3D relics (`ui/assets/meshy/*.webp`) + `29.4 KB` `256x256` `hero-linken.png` + `3` `.mp4` loops |
 | **TypeScript UI Build** | `0` drift (`node tools/build-ui.ts --check`) | `ui/src/{api,audio,dom,map,adventure1,adventures23,game}.ts` compiled to `ui/*.js` |
 | **DOM & Canvas Safety** | `0` `innerHTML`, `0` `eval` (`ast-grep` & `semgrep` clean) | `ui/dom.js` (`createElement` + `textContent` + SVG NS) & `ui/map.js` interactive drag-tilt canvas |

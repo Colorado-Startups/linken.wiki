@@ -5,7 +5,7 @@ Official-doc-verified MCP connection recipes, Official MCP Registry metadata (`i
 ```mermaid
 flowchart LR
   Clients["13+ Verified AI Platforms"] -->|Local stdio| Stdio["npx -y @colorado-startups/linken (src/cli.ts)"]
-  Clients -->|Universal bundle| Pkg["dist/linken-v1.5.0.mcpb + dist/linken-plugin/"]
+  Clients -->|Universal bundle| Pkg["dist/linken-v1.5.1.mcpb + dist/linken-plugin/"]
   Clients -->|Remote Streamable HTTP + OAuth| Remote["HTTPS /mcp Endpoint"]
   Registry["Official MCP Registry (server.json + mcpName)"] -.->|verifies| Stdio
   Stdio -->|LINKEN_HELPER_CMD| Helper["Trusted Helper + Keychain / Linux Secret Service"]
@@ -13,21 +13,21 @@ flowchart LR
   Pkg --> Stdio
 ```
 
-## Package, Registry & Bundle Identity (`v1.5.0`)
+## Package, Registry & Bundle Identity (`v1.5.1`)
 
 | Artifact | Value / Path | Role |
 | --- | --- | --- |
 | npm Package | `@colorado-startups/linken` (`Node >= 26`, `bin.linken = ./dist/cli.js`) | Scoped npm package and `npx` stdio entrypoint |
 | Registry `mcpName` | `io.github.Colorado-Startups/linken` (`server.json` `$schema` `2025-12-11`) | Verifies npm ownership for the Official MCP Registry |
 | Canonical `SKILL.md` | Root `SKILL.md` (`linken`) + `8` workflow skills + MCP `skills/list` | Cross-host entrypoint (`LINKEN_MCP_SKILLS=0` disables MCP skill serving) |
-| Desktop Extension | `dist/linken-v1.5.0.mcpb` (`manifest.json` `0.3`, `29,415` B `256x256` `icon.png`) | One-click Claude Desktop extension with `plugin/run.sh`, `src/`, `skills/` |
+| Desktop Extension | `dist/linken-v1.5.1.mcpb` (`manifest.json` `0.3`, `102` files, `29,415` B `icon.png`) | One-click Claude Desktop extension with `plugin/run.sh`, `src/`, `skills/` |
 | Universal Plugin | `dist/linken-plugin/` (`plugin.json`, `mcp.json`, `server.json`, `.claude-plugin/`, `.cursor-plugin/`, `8` skills) | Agent Plugins `1.0.0` bundle; `tools/build-plugin-bundle.ts` strips `AGENTS.md`, `CLAUDE.md`, `.git`, `node_modules` (`#224`) |
 
 ## 13-Platform Host Config Matrix (`src/hosts.ts`)
 
 | # | Platform | Config Path / Bundle | Config Key / CLI / Scheme | Skills Discovery |
 | ---: | --- | --- | --- | --- |
-| `1` | **Claude Desktop** (Chat, Cowork, Code) | `claude_desktop_config.json` / `.mcp.json` / `dist/linken-v1.5.0.mcpb` | `mcpServers.linken`, Custom Connector OAuth, or `/plugin install linken --marketplace Colorado-Startups/linken` | Plugin skills + MCP `skills/list` |
+| `1` | **Claude Desktop** (Chat, Cowork, Code) | `claude_desktop_config.json` / `.mcp.json` / `dist/linken-v1.5.1.mcpb` | `mcpServers.linken`, Custom Connector OAuth, or `/plugin install linken --marketplace Colorado-Startups/linken` | Plugin skills + MCP `skills/list` |
 | `2` | **OpenAI** (ChatGPT Connectors & Codex CLI/Desktop) | `~/.codex/config.toml` | `mcp_servers.linken` (`codex mcp add linken -- npx -y @colorado-startups/linken`) or ChatGPT Apps & Connectors | `.agents/skills/` + MCP `skills/list` |
 | `3` | **xAI** (Grok Build) | `~/.grok/mcp.json` | `mcpServers.linken` (`grok mcp add linken -- npx -y @colorado-startups/linken`) | MCP `skills/list` + `.agents/skills/` |
 | `4` | **Antigravity / Gemini** | `~/.gemini/config/mcp_config.json` | `mcpServers.linken` (`agy mcp add linken -- npx -y @colorado-startups/linken`) | Auto-discovers `.agents/skills/linken-*/SKILL.md` |
