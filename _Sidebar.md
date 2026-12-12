@@ -1,4 +1,4 @@
-### Linken (`v1.5.1`)
+### Linken (`v1.5.2`)
 
 * [[Home]]
 * [[Realm Regions and HUD|Realm-Regions-and-HUD]]

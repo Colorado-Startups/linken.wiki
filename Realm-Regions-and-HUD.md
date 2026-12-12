@@ -35,7 +35,7 @@ flowchart TB
 
 ## HUD Quality, WebP Assets & Security Contract
 
-| Layer | Verified Benchmark (`v1.5.1`) | Implementation |
+| Layer | Verified Benchmark (`v1.5.2`) | Implementation |
 | --- | --- | --- |
 | **Lighthouse Audit** | `100/100/100/100` (Perf, A11y, Best Practices, SEO) at `82ccb80` (`#276`) & `#278` | `:focus-visible` outlines, ARIA `tablist` / `progressbar` (`aria-valuenow`), WCAG AA `#8c5604` contrast, `<= 900px` & `<= 480px` grids |
 | **WebP Sprites & Asset Cap** | `534 KB` (`546,980` B) across `12` `.webp` sprites (`2.26 MB` total `ui/assets/` `< 3 MB` Worker cap) | `8` art sprites (`ui/assets/art/*.webp`) + `4` 3D relics (`ui/assets/meshy/*.webp`) + `29.4 KB` `256x256` `hero-linken.png` + `3` `.mp4` loops |

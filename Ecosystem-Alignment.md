@@ -8,7 +8,7 @@ flowchart LR
   TS <--> OSS["$0 Free Linux & macOS OSS (Apache-2.0)<br/>install.sh + Secret Service + 3-Adventure HUD"]
 ```
 
-## `v1.5.1` Alignment Delivery Scoreboard (`692e833`)
+## `v1.5.2` Alignment Delivery Scoreboard (`73ba29f`)
 
 | Milestone | PR | Status | Shipped Outcome |
 | --- | --- | --- | --- |
@@ -19,9 +19,9 @@ flowchart LR
 | Adventure 1 Personal HUD | `#275` | Shipped | Live virality meter, 90m Golden Hour timer, isolated `R/S/X/D` shortcuts, Halt Guard, Top Voice SVG gauge |
 | Adventure Hub + 2 & 3 HUD | `#276` | Shipped | Responsive 3-Adventure switcher, Company Page HUD, Group Citadel + Weekly Threads, `100/100/100/100` Lighthouse |
 | WebP Sprites & `v1.5.0` | `#277` | Shipped | `534 KB` (`546,980` B) across `12` `.webp` sprites (`2.26 MB` `ui/assets/` `< 3 MB` Worker cap), `tools/sample-export.ts`, closes `#269` |
-| Notifications Watch & `v1.5.1` | `#278` / `#279` | Shipped | `notifications_{add,next,mark}` (`38` MCP tools), `+10 XP` on `done`, HUD `Watch` sub-view, `dist/linken-v1.5.1.mcpb` |
+| Notifications Watch & `v1.5.2` | `#278` / `#279` / `#280` / `#281` | Shipped | `notifications_{add,next,mark}` (`38` MCP tools), `+10 XP` on `done`, legacy key migration, `offset`/`nextOffset` Watch pagination, `dist/linken-v1.5.2.mcpb` |
 
-## Language Composition (`v1.5.1` at `692e833`)
+## Language Composition (`v1.5.2` at `73ba29f`)
 
 | Language | Share (`v1.5.0`) | Role in `Colorado-Startups/linken` |
 | --- | --- | --- |
