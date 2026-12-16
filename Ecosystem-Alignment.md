@@ -1,10 +1,12 @@
 # Linken Ecosystem Alignment
 
 > Alignment blueprint and `v1.5.0` execution ledger for [`Colorado-Startups/linken`](https://github.com/Colorado-Startups/linken) ([Issue #269](https://github.com/Colorado-Startups/linken/issues/269) closed via `#277` | [Project Board #9](https://github.com/orgs/Colorado-Startups/projects/9)).
+>
+> Everything below is a dated release and source-metadata receipt kept as written. None of it is evidence of npm publication, Official MCP Registry registration, or buyer proof on all hosts.
 
 ```mermaid
 flowchart LR
-  AI["13+ Verified AI Platforms<br/>SKILL.md + io.github.Colorado-Startups/linken"] <--> TS["Node 26 Native TypeScript + UI Build<br/>38 MCP Tools + 8 Skills + .mcpb"]
+  AI["13+ Documented AI Platforms<br/>SKILL.md + io.github.Colorado-Startups/linken"] <--> TS["Node 26 Native TypeScript + UI Build<br/>38 MCP Tools + 8 Skills + .mcpb"]
   TS <--> OSS["$0 Free Linux & macOS OSS (Apache-2.0)<br/>install.sh + Secret Service + 3-Adventure HUD"]
 ```
 
@@ -34,6 +36,6 @@ flowchart LR
 
 | Pillar | Standard |
 | --- | --- |
-| License & Distribution | Public `Apache-2.0`; `$0` free self-install for Linux and macOS community builders (`./install.sh` or `npx -y @colorado-startups/linken`) |
+| License & Distribution | Public `Apache-2.0`; `$0` free self-install for Linux and macOS community builders (`./install.sh` per the [canonical README](https://github.com/Colorado-Startups/linken/blob/main/README.md); the scoped `npx` form applies only after the exact published npm version is verified) |
 | Public Repo Boundary | Zero commercial store pricing or purchase flows in `Colorado-Startups/linken`; downstream commercial packaging lives separately |
 | All-AI Policy & Ban | OpenAI (`ChatGPT`/`Codex`) and xAI (`Grok Build`) enabled (`13+` platforms); China-hosted model ban (`EXCLUDED_AI_PLATFORMS`) enforced |

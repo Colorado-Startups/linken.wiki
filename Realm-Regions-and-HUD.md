@@ -1,6 +1,6 @@
 # Realm Regions and HUD
 
-Local sunlit **3-Adventure 3D HUD** (`node src/cli.ts ui` or `npx -y @colorado-startups/linken ui` at `http://127.0.0.1:4173`) scoring `100/100/100/100` on Lighthouse (`PR #276`) with `534 KB` WebP diorama sprites and a strict `< 5 ms` CPU budget.
+Local sunlit **3-Adventure 3D HUD** (`node src/cli.ts ui` from a source checkout, or `linken ui` from an installed package, at `http://127.0.0.1:4173`) with `534 KB` WebP diorama sprites and a strict `< 5 ms` CPU budget. The `100/100/100/100` Lighthouse score (`PR #276`) and timings below are dated `v1.5.2` receipts as written, not new deployed proof. The scoped `npx` command form applies only after the exact published npm version is verified.
 
 ```mermaid
 flowchart TB

@@ -1,6 +1,6 @@
 # Top Voice and Outcome Radar
 
-Tracks the 6 official signals LinkedIn Editorial evaluates in `< 1 ms` CPU over indexed local SQLite state (`src/topvoice.ts`), paired with `analytics_sync` (`v1.4.4`) and Adventure 2 Company Page analytics (`company_analytics_sync` in `v1.5.0`).
+Tracks 6 project-defined coaching pillars in `< 1 ms` CPU over indexed local SQLite state (`src/topvoice.ts`), paired with `analytics_sync` (`v1.4.4`) and Adventure 2 Company Page analytics (`company_analytics_sync` in `v1.5.0`). These pillars are Linken's own local coaching model: they are not a LinkedIn official scoring formula, and no pillar or tier guarantees any badge, editorial evaluation, or growth outcome.
 
 ```mermaid
 flowchart LR

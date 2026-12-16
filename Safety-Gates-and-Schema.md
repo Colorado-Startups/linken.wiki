@@ -29,7 +29,9 @@ sequenceDiagram
 | **Human Publish Gate (`askHuman`)** | `/usr/bin/osascript` (`Cancel` default, `120s` timeout) | `zenity --question --default-cancel` or `kdialog --inputbox` (`PUBLISH`), or `/dev/tty` (`PUBLISH`, `120s`) | Forwards `DISPLAY`, `WAYLAND_DISPLAY`, `XAUTHORITY`, `XDG_RUNTIME_DIR`, `DBUS_SESSION_BUS_ADDRESS`, `C.UTF-8` |
 | **Server & Helper Boundary** | `LINKEDIN_ACCESS_TOKEN` banned in MCP server env (`refuseToken`) | Same `refuseToken` + `LINKEN_DRY_RUN=1` zero-write rehearsal | Host pinned to `api.linkedin.com` & `www.linkedin.com`, zero redirects, `3` caller headers max |
 
-## Schema v3 SQLite Tables (`src/state.ts`, `src/game.ts`, `src/store.ts`)
+## Schema v3 SQLite Tables (released `v1.5.2`)
+
+The table below is preserved as released in `v1.5.2` (`src/state.ts`, `src/game.ts`, `src/store.ts` at that tag). Unreleased source is Schema v4 with snapshot-history state; read the actual [`src/state.ts`](https://github.com/Colorado-Startups/linken/blob/main/src/state.ts) in the selected artifact rather than this table for current source.
 
 | Table(s) | Purpose | Performance / Budget |
 | --- | --- | --- |
@@ -44,7 +46,7 @@ sequenceDiagram
 | --- | --- | --- |
 | **Self-Serve API + `/rest/me` Fallback** | `GET /v2/userinfo` with `403` -> `GET /rest/me` fallback, `POST /rest/posts`, image & PDF uploads via Human Publish Gate | **Allowed** (`openid`, `profile`, `w_member_social`, `r_basicprofile`) |
 | **Company Page (`linken-company`, Adventure 2)** | Defaults to **Terms-safe Guided mode** (copy/media checklist + local SQLite queue & snapshots); switches to gated `transport` API mode only when `LINKEN_ORG_SCOPES=1` | **Allowed** (`Guided` default prevents unapproved org writes) |
-| **Community Management API (`analytics_sync`)** | `memberCreatorPostAnalytics` (complete `IMPRESSION` + `COMMENT` + `REACTION` dedup), `memberFollowersCount`, `/rest/connections` | **Allowed** (verified org app + Standard Tier walkthrough) |
+| **Community Management API (`analytics_sync`)** | `memberCreatorPostAnalytics` (complete `IMPRESSION` + `COMMENT` + `REACTION` dedup), `memberFollowersCount`, `/rest/connections` | **Conditional** on the actual grant and tier of the member's own app at run time, never on a code or mode flag; this page is not evidence of any production grant |
 | **Local Export Ingestion (`archive_load`)** | User-downloaded `.zip` (`Connections.csv`, `messages.csv`, `Shares.csv`) + Creator Analytics `.xlsx` | **Allowed** (zero scraping; local files only) |
-| **EEA/CH Portability API (`#248`)** | Optional `r_dma_portability_member` snapshot sync | **Allowed in EEA/CH only** (open feature `#248`) |
+| **Third-Party Data Portability** | Official third-party portability route, when actually granted | **Pending** eligibility, regional terms, and consent proof under [public card `343786379`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=343786379); the manual export fallback is not an official sync, and no eligibility is asserted by analogy for any country |
 | **Chrome DOM Driving / Scraping** | Browser extensions reading, modifying, or auto-clicking `linkedin.com` | **PROHIBITED** (UA Section 8.2) |

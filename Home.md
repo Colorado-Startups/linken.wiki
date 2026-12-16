@@ -1,11 +1,18 @@
-# Linken Wiki (`v1.5.2`)
+# Linken Wiki (released `v1.5.2` + unreleased source)
 
-Local-first LinkedIn MCP server (`38` tools, `8` skills, `13+` AI platforms) and sunlit 3-Adventure 3D HUD framed as **The Lightbringer's Realm** (`$0` Apache-2.0 Linux & macOS OSS behind an explicit human Publish gate).
+Local-first LinkedIn MCP server and sunlit 3-Adventure 3D HUD framed as **The Lightbringer's Realm** (`$0` Apache-2.0 Linux & macOS OSS behind an explicit human Publish gate).
+
+| Proof boundary | Meaning |
+| --- | --- |
+| Released `v1.5.2` (`73ba29f`) | `38` tools, `8` skills, Schema v3. Dated receipts below (Lighthouse, timings, sizes) describe this tag as written, not current buyer or deployed proof |
+| Unreleased source (`0eb` era) | `44` tools, Schema v4, `6` snapshot-history tools. Not yet released, frozen, or buyer-proven; see [SPEC acceptance index](https://github.com/Colorado-Startups/linken/blob/main/SPEC.md) |
+| Host coverage | Documented recipes and schema proof across `13+` AI platforms, not end-to-end buyer testing on every host/OS combination |
+| Package identity | `@colorado-startups/linken` metadata exists in source. npm publication and Official MCP Registry registration are **not** claimed until the frozen artifact is verified |
 
 ```mermaid
 flowchart LR
   Hosts["13+ AI Hosts (stdio / .mcpb / HTTP OAuth)"] -->|MCP + skills/list| Server["Linken v1.5.2 (src/server.ts + src/company.ts + src/notifications.ts)"]
-  Server -->|SQLite WAL| DB["Schema v3 (src/state.ts + src/game.ts)"]
+  Server -->|SQLite WAL| DB["Schema v3 released / v4 unreleased source (src/state.ts + src/game.ts)"]
   Server -->|Loopback 127.0.0.1:4173| HUD["3-Adventure 3D HUD (100/100/100/100 Lighthouse)"]
   Server -->|LINKEN_GATES + Pace Caps| Helper["Trusted Helper (trusted/linken-linkedin.mjs)"]
   Store["macOS Keychain / Linux Secret Service or 600 Token"] -->|stdin pipe| Helper
@@ -15,10 +22,12 @@ flowchart LR
 
 ## `v1.5.2` Architecture & KPI Snapshot
 
-| Dimension | `v1.5.2` Verified Metric (`73ba29f`) | Details |
+Dated receipts for the released `v1.5.2` tag (`73ba29f`) as written. They are historical release evidence, not current buyer or deployed proof.
+
+| Dimension | `v1.5.2` Receipt (`73ba29f`) | Details |
 | --- | --- | --- |
 | **MCP Tools & Skills** | `38` tools & `8` workflow skills | `30` core/game/analytics + `5` Company Page (`linken-company`) + `3` Notifications Watch tools |
-| **Verified AI Hosts** | `13+` platforms + Registry ID | `@colorado-startups/linken`, `io.github.Colorado-Startups/linken`, `dist/linken-v1.5.2.mcpb` |
+| **Documented AI Host Recipes** | `13+` platforms + Registry metadata | `@colorado-startups/linken`, `io.github.Colorado-Startups/linken`, `dist/linken-v1.5.2.mcpb`; metadata is not npm publication or Registry registration |
 | **Free Linux & macOS OSS** | `$0` Apache-2.0 (`./install.sh`) | Secret Service (`secret-tool`) / `chmod 600` XDG + `zenity` / `kdialog` / `/dev/tty` gate |
 | **3-Adventure 3D HUD** | Personal, Company, Group & Watch | `100/100/100/100` Lighthouse (`PR #276`, `#278`), `534 KB` (`546,980` B) across `12` WebP sprites |
 | **Runtime & CPU Budget** | Node `>= 26` native `.ts` (`< 5 ms`) | Zero-build `src/*.ts`, `< 1.5 ms` SQLite WAL transactions, `< 3 MB` Worker asset ceiling |
@@ -29,12 +38,14 @@ flowchart LR
 | --- | --- |
 | [[Realm Regions and HUD|Realm-Regions-and-HUD]] | 3-Adventure Hub (Personal Profile, Company Page `API`+`Guided`, Group Citadel + Weekly Threads), `100/100/100/100` Lighthouse, `534 KB` WebP sprites |
 | [[Top Voice and Outcome Radar|Top-Voice-and-Outcome-Radar]] | 6 editorial pillars (`< 1 ms`), `analytics_sync` Outcome Ledger, `company_analytics_sync` KPIs |
-| [[13 Host MCP Pairing|13-Host-MCP-Pairing]] | All 13 verified AI platforms, `server.json`, `SKILL.md`, `dist/linken-v1.5.2.mcpb`, China-hosted exclusion guardrail |
+| [[13 Host MCP Pairing|13-Host-MCP-Pairing]] | 13+ documented AI platform recipes, `server.json`, `SKILL.md`, `dist/linken-v1.5.2.mcpb`, China-hosted exclusion guardrail |
 | [[Lightbringer Codex and Arena|Lightbringer-Codex-and-Arena]] | 5-boss Troll Combat matrix (`.webp`), 6 60-second Codex guides, Group Elf/Troll & Weekly Threads rhythm |
 | [[Safety Gates and Schema|Safety-Gates-and-Schema]] | macOS + Linux (`zenity`/`kdialog`/`/dev/tty`) Human Publish Gate, Keychain & Secret Service isolation, Schema v3 |
 | [[Ecosystem Alignment|Ecosystem-Alignment]] | `v1.5.2` shipped alignment (`#269` via `#277`; Notifications Watch `#278`/`#280`/`#281`), TypeScript `81%+` footprint, Apache-2.0 OSS |
 
-## 38 MCP Tools Across 8 Workflow Skills
+## 38 MCP Tools Across 8 Workflow Skills (released `v1.5.2`)
+
+Tool counts below describe the released `v1.5.2` artifact. Unreleased source carries `44` tools including `6` snapshot-history tools; measure the chosen artifact, never assume one count covers both.
 
 | Skill | Tools (`38` total) | Role |
 | --- | --- | --- |
@@ -60,10 +71,14 @@ flowchart LR
 | `v1.4.1` | `d97ffeb` | Restored Linken hero, tactile 3D diorama bosses/islands, minimal-text HUD |
 | `v1.4.0` | `f81f534` | Schema v3 RPG engine, Top Voice Radar, Codex, 5 game MCP tools, L6 HUD |
 
-## Open Backlog & [Project Board #9](https://github.com/orgs/Colorado-Startups/projects/9) (`P0 -> P2`)
+## Canonical Work Navigation
 
-| Priority | Item | Type | Next Step |
-| :---: | --- | :---: | --- |
-| `P0` | Publish `@colorado-startups/linken` `v1.5.2` (`npm` + Official MCP Registry) | Feature | Owner interactive `npm publish --access public` (`colorado-startups` org) + `mcp-publisher publish` |
-| `P1` | `v1.6`: Local Snapshot Diff & Unfollow Watcher | Feature | Compare `Connections.csv` / pasted follower snapshots locally with zero scraping |
-| `P2` | Issue [`#248`](https://github.com/Colorado-Startups/linken/issues/248) (`r_dma_portability_member`) | Enhancement | Optional EEA & Switzerland Member Data Portability API sync (`#268`, `#269` shipped in `v1.5.0`) |
+Current status, priorities, and sequencing live only on [Project Board #9](https://github.com/orgs/Colorado-Startups/projects/9) and the issue tracker; this wiki does not duplicate them.
+
+| Canonical item | Scope |
+| --- | --- |
+| [Card `339185607`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=339185607) | Snapshot history: S1 read-only diagnosis and ownership-safe resume; S2 guarded manual abandon (planned, not implemented) |
+| [Card `339185571`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=339185571) | Release proof: R1 candidate artifact identity, R2 runnable free Linux, R3 npm then Registry resolution |
+| [Card `343786379`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=343786379) | Portability: P1 official third-party eligibility and consent, P2 authorized baseline, P3 changelog within consent |
+| [Issue `#293`](https://github.com/Colorado-Startups/linken/issues/293) | Blocking defect: archive input ambiguity (unrecognized headings, empty/ambiguous sources, duplicate basenames) |
+| [Card `344688073`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=344688073) | W1 public tracking-rules cleanup |
