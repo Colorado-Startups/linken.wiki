@@ -4,6 +4,7 @@ Local-first LinkedIn MCP server and sunlit 3-Adventure 3D HUD framed as **The Li
 
 | Proof boundary | Meaning |
 | --- | --- |
+| Public product page | [coloradostartups.org/linken-app/](https://coloradostartups.org/linken-app/) (linked from `README.md` via `#308`, `589262f`) |
 | Released `v1.5.2` (`73ba29f`) | `38` tools, `8` skills, Schema v3. Dated receipts below (Lighthouse, timings, sizes) describe this tag as written, not current buyer or deployed proof |
 | Unreleased source (`0eb` era) | `44` tools, Schema v4, `6` snapshot-history tools. Not yet released, frozen, or buyer-proven; see [SPEC acceptance index](https://github.com/Colorado-Startups/linken/blob/main/SPEC.md) |
 | Host coverage | Documented recipes and schema proof across `13+` AI platforms, not end-to-end buyer testing on every host/OS combination |
