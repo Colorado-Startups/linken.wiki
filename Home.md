@@ -82,3 +82,13 @@ Current status, priorities, and sequencing live only on [Project Board #9](https
 | Portability | [P1 `343786379`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=343786379) official third-party eligibility and consent; [P2 `344737368`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=344737368) authorized baseline; [P3 `344737370`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=344737370) changelog within consent |
 | [Issue `#293`](https://github.com/Colorado-Startups/linken/issues/293) | Blocking defect: archive input ambiguity (unrecognized headings, empty/ambiguous sources, duplicate basenames) |
 | [Card `344688073`](https://github.com/orgs/Colorado-Startups/projects/9?pane=issue&itemId=344688073) | W1 public tracking-rules cleanup |
+
+## Canonical Character Art (Brand Decision 141)
+
+| Asset | Canonical Source |
+| --- | --- |
+| Portrait (`512x512` Web) | ![Linken](https://coloradostartups.org/art/avatars/linken.png) ([`coloradostartups.org/art/avatars/linken.png`](https://coloradostartups.org/art/avatars/linken.png)) |
+| Master (`1024x1024` PNG) | [`character-kit/avatars/linken-1024.png`](https://github.com/Colorado-Startups/character-kit/blob/main/avatars/linken-1024.png) |
+| Wide Brand Card (`1280x640`) | [`brand/dist/social/link.jpg`](https://github.com/Colorado-Startups/brand/blob/main/dist/social/link.jpg) |
+
+**Sync rule:** `Colorado-Startups/brand` owns wide cards, keeper stills, and Rive scenes; `Colorado-Startups/character-kit` owns `512`/`1024` gold-octagon avatars and SHA-256 `avatars/manifest.json`. Upgraded `ui/assets/art/hero-linken.png` and `.webp` to the hand-painted cobalt-tunic elf scout style (`linken#306`).
