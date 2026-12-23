@@ -6,7 +6,7 @@
 
 ```mermaid
 flowchart LR
-  AI["13+ Documented AI Platforms<br/>SKILL.md + io.github.Colorado-Startups/linken"] <--> TS["Node 26 Native TypeScript + UI Build<br/>38 MCP Tools + 8 Skills + .mcpb"]
+  AI["Cloudflare Open-Weight Model & AI Apps<br/>SKILL.md + io.github.Colorado-Startups/linken"] <--> TS["Node 26 Native TypeScript + UI Build<br/>38 MCP Tools + 8 Skills + .mcpb"]
   TS <--> OSS["$0 Free Linux & macOS OSS (Apache-2.0)<br/>install.sh + Secret Service + 3-Adventure HUD"]
 ```
 
@@ -15,7 +15,7 @@ flowchart LR
 | Milestone | PR | Status | Shipped Outcome |
 | --- | --- | --- | --- |
 | Free Linux OSS | `#271` | Shipped | `./install.sh` (`~/.local` + `--hardened` `/usr/local`), `linken-token` (`secret-tool` / `chmod 600`), `zenity` / `kdialog` / `/dev/tty` Publish gate |
-| 13+ MCP Hosts & Registry | `#272` | Shipped | `@colorado-startups/linken`, `server.json` (`io.github.Colorado-Startups/linken`), `src/hosts.ts`, `SKILL.md`, TS `build-plugin-bundle.ts` & `build-npm.ts` |
+| MCP Hosts & Registry | `#272` | Shipped | `@colorado-startups/linken`, `server.json` (`io.github.Colorado-Startups/linken`), `src/hosts.ts`, `SKILL.md`, TS `build-plugin-bundle.ts` & `build-npm.ts` |
 | Adventure 2 Company Tools | `#273` | Shipped | `src/company.ts` (`5` tools -> `35` total) + `linken-company` skill (`8` total) in Terms-safe `Guided` or `API` mode |
 | UI TS & Gated Routes | `#274` | Shipped | `ui/src/*.ts` compiler (`tools/build-ui.ts`), loopback CSRF + Origin + `Sec-Fetch-Site` + helper-gated HUD routes |
 | Adventure 1 Personal HUD | `#275` | Shipped | Live virality meter, 90m Golden Hour timer, isolated `R/S/X/D` shortcuts, Halt Guard, Top Voice SVG gauge |
@@ -32,10 +32,10 @@ flowchart LR
 | **HTML + CSS** | `3.3%` (`38.1 KB`) | Local 3-Adventure HUD shell (`ui/index.html`, `ui/game.css`) and quality reports |
 | **Python + Shell** | `2.3%` (`27.6 KB`) | Merge policy gate (`tools/merge_policy*.py`), POSIX `install.sh`, `trusted/linken-token`, `trusted/linken-linkedin`, `plugin/*.sh` |
 
-## Distribution, OSS & Sovereign AI Guardrails
+## Distribution, OSS & Privacy Guardrails
 
 | Pillar | Standard |
 | --- | --- |
 | License & Distribution | Public `Apache-2.0`; `$0` free self-install for Linux and macOS community builders (`./install.sh` per the [canonical README](https://github.com/Colorado-Startups/linken/blob/main/README.md); the scoped `npx` form applies only after the exact published npm version is verified) |
 | Public Repo Boundary | Zero commercial store pricing or purchase flows in `Colorado-Startups/linken`; downstream commercial packaging lives separately |
-| All-AI Policy & Ban | OpenAI (`ChatGPT`/`Codex`) and xAI (`Grok Build`) enabled (`13+` platforms); China-hosted model ban (`EXCLUDED_AI_PLATFORMS`) enforced |
+| AI App Support & Privacy | Start with your own open-weight model on Cloudflare paired with Linken docs, or connect AI apps you already use like Hermes, OpenCode, and Devin; only you see your data (`EXCLUDED_AI_PLATFORMS` enforces the supported-app allow-list) |

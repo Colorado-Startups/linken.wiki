@@ -17,7 +17,7 @@ flowchart LR
 
 | Pillar | Source Signals | Target / Scoring Basis |
 | --- | --- | --- |
-| **Original Voice** (`original_voice`) | `voice.md` loaded (`+40`), `game_beacons` average score (`+30`), `post_analyze_ready` count (`+30`) | `Ready >= 75` with zero AI filler or em dashes |
+| **Original Voice** (`original_voice`) | `voice.md` loaded (`+40`), `game_beacons` average score (`+30`), `post_analyze_ready` count (`+30`) | `Ready >= 75` with clear founder voice and concrete proof |
 | **Niche Authority** (`niche_authority`) | `mission.json` terms (`+40`), lit realm regions (`+30`), Outcome Ledger posts & rare drops (`+30`) | Rare drop at `impressions >= 500`, `comments >= 3`, or `reactions >= 15` |
 | **Sustainable Cadence** (`sustainable_cadence`) | 12-week trailing shares (`24` target = `2+/wk`) + ISO week streak (`+30`) | `2` to `4` beacons/week; rest days never break streak |
 | **Conversation Depth** (`conversation_depth`) | 30-day `comment_create`, `reply_done`, `troll_spar_win`, and 90m Golden Hour answers | Early comment replies inside 90m Golden Hour (`+1 Heart`) |

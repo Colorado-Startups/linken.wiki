@@ -28,11 +28,11 @@ flowchart TB
 | Surface | Rhythm & Guardrails | Outcome |
 | --- | --- | --- |
 | **Elf / Troll Gate (`groups_check`, `groups_mark`)** | Evaluates `Join Requests` or `Member Hygiene` against `places`, `mission`, `community`, `min_mutuals_trust >= 5`, and `sales`/`spam` hits | `APPROVE` / `KEEP` (`Elf Ally`), `DECLINE` / `REMOVE` (`Troll Shield`, capped at `25/day`, `10/sitting`, `15-45s` gap), or `REVIEW` |
-| **Weekly Threads Builder** | Per-`(group, day)` template store (`Mon Welcome`, `Wed Asks & Offers`, `Fri Colorado Wins`) with Spotlight focus, pillar chips, checklist, and zero em dashes | One-click copy-ready community prompts without resetting edits across group or day switches |
+| **Weekly Threads Builder** | Per-`(group, day)` template store (`Mon Welcome`, `Wed Asks & Offers`, `Fri Colorado Wins`) with Spotlight focus, pillar chips, and checklist | One-click copy-ready community prompts without resetting edits across group or day switches |
 
 ## 6 Codex Guides (`60s` each) & 4 Ally Quest Cards
 
 | Category | Identifiers (`src/guides.ts` & `src/ui-rpg.ts`) |
 | --- | --- |
-| **6 Codex Guides (`game_guide`)** | `lightbringers_code`, `hooks_and_saves`, `slaying_trolls`, `warm_allies`, `safe_pace_terms`, `pairing_ai_companion` (`13+` hosts + `server.json`) |
+| **6 Codex Guides (`game_guide`)** | `lightbringers_code`, `hooks_and_saves`, `slaying_trolls`, `warm_allies`, `safe_pace_terms`, `pairing_ai_companion` (`server.json` + MCP pairing) |
 | **4 Ally Quest Cards (`CONVERSATION_QUEST_CARDS`)** | `share_artifact`, `peer_question`, `celebrate_ship`, `warm_intro` (zero cold pitch-slapping) |

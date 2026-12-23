@@ -4,7 +4,7 @@ No personal post, comment, media upload, or Company Page write reaches LinkedIn 
 
 ```mermaid
 sequenceDiagram
-  participant AI as AI Host (13+ Platforms)
+  participant AI as AI App (Cloudflare Model / MCP)
   participant MCP as Linken Server (src/server.ts)
   participant Halt as Halt, Pace & LINKEN_GATES
   participant Helper as Trusted Helper (trusted/linken-linkedin.mjs)
